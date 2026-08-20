@@ -52,6 +52,7 @@ use std::slice;
 /// to get an (even mutable) slice of the entries in the set.
 ///
 /// See http://research.swtch.com/sparse for more details.
+#[derive(Clone, Default)]
 pub struct SparseSet<T> {
     dense: Vec<Entry<T>>,
     sparse: Vec<usize>,
